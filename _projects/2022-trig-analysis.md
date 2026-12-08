@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
+title: Truss Portfolio Project
+description: Class project involving Trusses
 technologies:
   - MATLAB
   - Python
